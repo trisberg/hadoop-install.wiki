@@ -10,8 +10,6 @@ This repository contains a simple single-node configuration for Hadoop running w
 
 link:https://www.virtualbox.org/[VirtualBox] is free open source virtualization software that allows you to easily create virtual machines. We will be using it to create a VM for our Hadoop installation. Download the package for your operating system from link:https://www.virtualbox.org/wiki/Downloads[https://www.virtualbox.org/wiki/Downloads]. Follow the installation instruction that correspond to your operating system.
 
-NOTE: The current version of VirtualBox is 5.0. Until Vagrant supports this version we recommend downloading the 4.3 version of VirtualBox.
-
 === Install Vagrant
 
 link:http://docs.vagrantup.com/v2/installation/[Installing Vagrant] has instructions for install Vagrant which allows you to easily create virtual machines.
