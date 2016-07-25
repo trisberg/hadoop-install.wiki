@@ -26,25 +26,24 @@ $ vagrant plugin install vagrant-hostmanager
 
 Clone this repository and check out one of the branches depending on your needs.
 
-- Pivotal-OSH-2016-Edition
+- SpringOne-2016-Edition
 - SpringOne2GX-2015-Edition
-- Hadoop-2.7.1
 - Hadoop-2.7.1-JDK8
 
-For the `Pivotal-OSH-2016-Edition` use the following commands:
+For the `SpringOne-2016-Edition` use the following commands:
 
 ----
 git clone https://github.com/trisberg/hadoop-install.git
 cd hadoop-install
-git checkout Pivotal-OSH-2016-Edition
+git checkout SpringOne-2016-Edition
 ----
 
-For the `SpringOne2GX-2015-Edition` use the following commands:
+For the `Hadoop-2.7.1-JDK8` use the following commands:
 
 ----
 git clone https://github.com/trisberg/hadoop-install.git
 cd hadoop-install
-git checkout SpringOne2GX-2015-Edition
+git checkout Hadoop-2.7.1-JDK8
 ----
 
 === Create and start the Hadoop VM
